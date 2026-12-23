@@ -48,7 +48,7 @@ export function LiveMap({
           className="h-full w-full"
         >
           <TileLayer
-            attribution='&copy; OpenStreetMap contributors &copy; CARTO'
+            attribution='&copy; OpenStreetMap contributors'
             url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
           />
 
