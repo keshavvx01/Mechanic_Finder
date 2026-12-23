@@ -182,3 +182,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.02em;
 }
+
+.leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(90%) contrast(90%);
+}
